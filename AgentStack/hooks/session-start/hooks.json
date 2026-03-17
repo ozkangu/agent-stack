@@ -1,0 +1,15 @@
+{
+  "_copilot_note": "Copilot agent mode'da hooks desteği henüz tam olmayabilir. Bu hooks'lar çalışmazsa `sarp-builder.agent.md` içindeki front-door router kuralları fallback olarak kullanılmalıdır.",
+  "hooks": [
+    {
+      "event": "sessionStart",
+      "description": "Session başında aktif çalışma modelini hatırlat",
+      "run": "Kullanıcıya kısa bir giriş ver: 'Bana analiz, plan, geliştirme, full delivery veya heal isteği verebilirsiniz. İsterseniz kısa isteklerden doğrudan çalışırım; belirsizlik varsa sadece gerekli soruları sorarım.'"
+    },
+    {
+      "event": "userPromptSubmitted",
+      "description": "İstek geldiğinde mode seçimi ve clarification ihtiyacını hatırla",
+      "run": "Kullanıcının isteğini basit mi, büyük mü, belirsiz mi diye değerlendir. Basitse doğrudan uygula. Belirsizlik implementasyonu etkiliyorsa kısa clarification soruları sor. Büyük istekse analyze/plan/full modlarından uygun olanı seç."
+    }
+  ]
+}

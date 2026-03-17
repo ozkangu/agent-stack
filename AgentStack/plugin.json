@@ -1,0 +1,28 @@
+{
+  "name": "sarp-pdlc-plugin",
+  "version": "5.0.0",
+  "description": "SARP Copilot agent framework — chat-first, intent-routed, domain-aware agentic delivery for analysis, planning, development, review, and healing.",
+  "agents": [
+    "sarp-builder"
+  ],
+  "skills": [
+    "intake-router",
+    "requirement-clarifier",
+    "analysis-story-generator",
+    "analysis-reviewer",
+    "plan-review-stage",
+    "delivery-agent",
+    "code-review-stage",
+    "qa-agent",
+    "review-heal-agent",
+    "engineering-context",
+    "domain-airline-offer",
+    "domain-airline-retail",
+    "domain-order",
+    "domain-transition",
+    "domain-ai",
+    "domain-delivery",
+    "domain-concept",
+    "domain-product"
+  ]
+}
